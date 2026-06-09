@@ -1,0 +1,19 @@
+streamlit>=1.37.0
+python-dotenv>=1.0.1
+
+# LangChain
+langchain>=0.3.0
+langchain-core>=0.3.0
+
+# LangGraph
+langgraph>=0.2.50
+
+# Gemini
+langchain-google-genai>=2.1.0
+google-generativeai>=0.8.5
+
+# Data Validation
+pydantic>=2.10.0
+
+# Optional Utilities
+typing-extensions>=4.12.2
